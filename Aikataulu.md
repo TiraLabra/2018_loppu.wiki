@@ -27,7 +27,7 @@
 
 # Viikko 4:
 
-* Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on sama kuin viikon 4 deadline.
+* Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on sama kuin viikon 5 deadline.
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
 * Palautus 4: perjantaina 17.8 klo 23.59
@@ -38,7 +38,7 @@
 
 # Viikko 5:
 
-* Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on sama kuin DL 5.
+* Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen. Katso tiralabtoolista linkki katselmoitavaan repoon. Vertaisarvionnin deadline on sama kuin DL 6.
 
 * Palautus 5: perjantaina 24.8 klo 23.59
    * Ensimmäinen vertaisarviointi tehtynä (Löydät linkin katselmoitavaan repoon tiralabtoolista)
