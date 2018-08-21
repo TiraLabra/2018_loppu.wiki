@@ -9,7 +9,7 @@ Kaikille pakollinen aloitustilaisuus maanantaina 23.7. klo 15 - 16 luokassa B222
 Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 
 ## IRC ja telegram
-Kurssin IRC-kanava on **#tiralabra2017** @IRCnet.
+Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 Kurssin [telegram-kanava](https://t.me/tkttiralabra).
 
 Ohjaajaa ei telegrammista löydy mutta siellä saanee hengata jos haluaa. Ircistä tavoittaa aika hyvin etenkin highlightaamalla.
