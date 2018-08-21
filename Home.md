@@ -12,7 +12,7 @@ Jos et pääse paikalle, ota yhteyttä ohjaajaan.
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 Kurssin [telegram-kanava](https://t.me/tkttiralabra).
 
-Ohjaajaa ei telegrammista löydy mutta siellä saanee hengata jos haluaa. Ircistä tavoittaa aika hyvin etenkin highlightaamalla.
+Telegram kanava on (yleensä) sillattu irkkiin, joten ohjaajaan päässee käsiksi kumaapkin kautta.
 
 ## Ohjaus
 * Loppukesän labrassa ei välttämättä järjestetä viikoittaista ohjausta ollenkaan.
