@@ -56,9 +56,9 @@
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse.
    * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
 
-# Demo TBD:
+# Demo: torstaina 6.9. klo 12
 
-* Exactumin luokassa TBD
+* Exactumin luokassa CK111
 * Lyhyt noin 5-7 minuuttinen esitys ja mahdollisiin kysymyksiin vastailu
 
 
